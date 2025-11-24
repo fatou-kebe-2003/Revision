@@ -11,11 +11,7 @@
 
         <!-- Vos entités -->
         <class>sn.edu.isepat.tic.p6.entities.Utilisateur</class>
-        <class>sn.edu.isepat.tic.p6.entities.Departement</class>
-        <class>sn.edu.isepat.tic.p6.entities.carteApprenant</class>
-        <class>sn.edu.isepat.tic.p6.entities.Filiere</class>
-        <class>sn.edu.isepat.tic.p6.entities.Promo</class>
-        <class>sn.edu.isepat.tic.p6.entities.SalleDeClasse</class>
+
 
         <properties>
             <!-- JDBC -->
