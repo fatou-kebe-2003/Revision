@@ -5,12 +5,15 @@
                                  https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
              version="3.0">
 
-    <persistence-unit name="dfePU" transaction-type="RESOURCE_LOCAL">
+    <persistence-unit name="Revision" transaction-type="RESOURCE_LOCAL">
 
         <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
 
         <!-- Vos entités -->
+
         <class>sn.edu.isepat.tic.p6.entities.Utilisateur</class>
+        <class>sn.edu.isepat.tic.p6.entities.Profil</class>
+
 
         <properties>
             <!-- JDBC -->
